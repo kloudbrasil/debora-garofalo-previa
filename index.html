@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Débora Garofalo Educação</title>
+<meta name="description" content="Formação de professores, palestras, projetos educacionais, consultoria e materiais didáticos. Liderados por Débora Garofalo, eleita a professora mais influente do mundo.">
+<meta name="theme-color" content="#92278F">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="assets/icons/icon-192.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;0,800;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css?v=3">
+</head>
+<body>
+
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- Abertura: o monograma DG se desenha -->
+<div class="intro" aria-hidden="true">
+  <div class="intro__marca" data-monograma></div>
+  <span class="intro__conta">00</span>
+</div>
+
+<!-- Monograma DG em 3D, fixo ao fundo -->
+<canvas id="cena" aria-hidden="true"></canvas>
+
+<div class="aviso-previa" role="note">
+  <span>Prévia de apresentação</span> Site em desenvolvimento pela Kloud. Conteúdo importado de deboragarofalo.com.br.
+</div>
+
+<header class="topo" data-topo>
+  <a class="topo__marca" href="#/" aria-label="Débora Garofalo Educação, início">
+    <img class="logo-escuro" src="assets/img/logo-roxo.webp" alt="Débora Garofalo" width="900" height="299">
+    <img class="logo-claro" src="assets/img/logo-branco.webp" alt="" width="900" height="299" aria-hidden="true">
+    <span>Educação</span>
+  </a>
+  <nav class="topo__nav" aria-label="Principal">
+    <a href="#/debora">Débora</a>
+    <a href="#/servicos">Serviços</a>
+    <a href="#/projetos">Projetos</a>
+    <a href="#/insights">Insights</a>
+    <a href="#/na-midia">Na mídia</a>
+    <a href="#/equipe">Equipe</a>
+  </nav>
+  <div class="topo__acoes">
+    <a class="btn btn--roxo btn--pequeno" href="#/contato">Fale com a equipe</a>
+    <button class="menu-botao" data-menu aria-expanded="false" aria-controls="menu-movel"><span></span><span></span><span class="sr">Abrir menu</span></button>
+  </div>
+</header>
+
+<!-- Menu do celular -->
+<nav class="menu-movel" id="menu-movel" aria-label="Menu" hidden>
+  <a href="#/">Início</a>
+  <a href="#/debora">Débora Garofalo</a>
+  <a href="#/servicos">Serviços</a>
+  <a href="#/projetos">Robótica com Sucata</a>
+  <a href="#/insights">Insights</a>
+  <a href="#/na-midia">Na mídia</a>
+  <a href="#/equipe">Equipe</a>
+  <a class="btn btn--magenta" href="#/contato">Fale com a equipe</a>
+</nav>
+
+<main id="conteudo" tabindex="-1">
+  <div id="app" aria-live="polite"></div>
+</main>
+
+<footer class="rodape" data-rodape>
+  <div class="rodape__topo">
+    <img class="rodape__mono" src="assets/img/mono-branco.webp" alt="" width="700" height="806" loading="lazy">
+    <div>
+      <img class="rodape__logo" src="assets/img/logo-branco.webp" alt="Débora Garofalo" width="900" height="299" loading="lazy">
+      <p class="rodape__frase">Formação de professores, projetos educacionais e materiais didáticos para escolas, redes, empresas e institutos.</p>
+    </div>
+  </div>
+  <div class="rodape__colunas">
+    <nav aria-label="Rodapé">
+      <h2>Navegue</h2>
+      <a href="#/debora">Débora Garofalo</a>
+      <a href="#/servicos">Serviços</a>
+      <a href="#/projetos">Robótica com Sucata</a>
+      <a href="#/insights">Insights</a>
+      <a href="#/na-midia">Na mídia</a>
+    </nav>
+    <div>
+      <h2>Redes</h2>
+      <a href="https://www.instagram.com/garofalodebora/" target="_blank" rel="noopener">@garofalodebora</a>
+      <a href="https://www.instagram.com/deboragarofaloedu/" target="_blank" rel="noopener">@deboragarofaloedu</a>
+    </div>
+    <div>
+      <h2>Contato</h2>
+      <a href="#/contato">Solicite uma proposta</a>
+      <a href="mailto:debora@deboragarofalo.com.br">debora@deboragarofalo.com.br</a>
+    </div>
+  </div>
+  <p class="rodape__base">© 2026 Débora Garofalo Educação · Prévia desenvolvida por Kloud Agência Digital · <a href="#/admin">Área administrativa</a></p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+<script type="module" src="assets/js/app.js?v=3"></script>
+</body>
+</html>
